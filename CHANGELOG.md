@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file. The format
 is roughly based on [Keep a Changelog], and this project adheres to
 [Semantic Versioning].
 
+## [2.3.0] - 2026-12-15
+
+### Added
+
+- Added a module for Human Metapneumovirus (HMPV)
+
 ## [2.2.0] - 2026-11-24
 
 ### Added
@@ -261,6 +267,7 @@ is roughly based on [Keep a Changelog], and this project adheres to
 
 <!-- Versions -->
 
+[2.3.0]: https://github.com/CDCgov/dais-ribosome/compare/v2.2.0...v2.3.0
 [2.2.0]: https://github.com/CDCgov/dais-ribosome/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/CDCgov/dais-ribosome/compare/v2.0.3...v2.1.0
 [2.0.3]: https://github.com/CDCgov/dais-ribosome/compare/v2.0.2...v2.0.3

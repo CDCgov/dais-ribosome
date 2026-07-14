@@ -12,8 +12,8 @@
 # Logs, input and output
 log*.txt
 out.log
-*.fa
-*.fasta
+/*.fa
+/*.fasta
 *.seq
 *.ins
 *.gen

@@ -1,6 +1,6 @@
 #!/bin/bash
 
-default_sswsort=v2.2.4
+default_sswsort=v2.4.0
 
 version=${PINNED_SSWSORT:-$default_sswsort}
 folder=sswsort-${version#v}

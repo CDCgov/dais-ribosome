@@ -48,3 +48,15 @@ chew_to_start = true
 
 [module.alignment]
 default = { match = 1, mismatch = 1, gap_open = 10, gap_extend = 1 }
+
+[[module]]
+name = "hmpv"
+references = "hmpv-references.fasta"
+cds_spec = "hmpv-cds-spec.tsv"
+alignment_method = "three-pass"
+
+[module.rules]
+chew_to_start = true
+
+[module.alignment]
+default = { match = 1, mismatch = 1, gap_open = 10, gap_extend = 1 }
